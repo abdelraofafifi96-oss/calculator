@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="titel">
+          <h1>Calculator</h1>
+        </div>
+
+        <div class="toggel">
+          <h3 class="toggle_titel">Switch Theme</h3>
+          <input
+            type="checkbox"
+            name="toggle checkbox"
+            id="toggle"
+            class="toggle_checkbox"
+          />
+          <label for="toggle" class="toggle_label"></label>
+        </div>
+      </header>
+      <input class="firstNumber" type="text" placeholder="Enter First Number" />
+      <input class="operator" type="text" placeholder="operator + / - / * " />
+      <input
+        class="secondNumber"
+        type="text"
+        placeholder="Enter Second Number"
+      />
+
+      <button onclick="calculate()">Calculate</button>
+      <div class="result"></div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
